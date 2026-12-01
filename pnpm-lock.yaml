@@ -198,8 +198,8 @@ importers:
   examples/cap-agents-aicore-vectorstore:
     dependencies:
       '@cap-js/agents':
-        specifier: ^0.9.10
-        version: 0.9.10(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
+        specifier: ^0.9.11
+        version: 0.9.11(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
       '@langchain/core':
         specifier: ^1.3.2
         version: 1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
@@ -224,13 +224,13 @@ importers:
     devDependencies:
       '@cap-js/sqlite':
         specifier: ^3
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
 
   examples/cap-agents-cds-vectorstore:
     dependencies:
       '@cap-js/agents':
-        specifier: ^0.9.10
-        version: 0.9.10(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
+        specifier: ^0.9.11
+        version: 0.9.11(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
       '@langchain/core':
         specifier: ^1.3.2
         version: 1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
@@ -255,13 +255,13 @@ importers:
     devDependencies:
       '@cap-js/sqlite':
         specifier: ^3
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
 
   examples/cap-agents-memory:
     dependencies:
       '@cap-js/agents':
-        specifier: ^0.9.10
-        version: 0.9.10(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
+        specifier: ^0.9.11
+        version: 0.9.11(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
       '@mi8y/cap-agents-memory':
         specifier: workspace:*
         version: file:packages/cap-agents-memory(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
@@ -277,13 +277,13 @@ importers:
     devDependencies:
       '@cap-js/sqlite':
         specifier: ^3
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
 
   examples/cap-agents-sdm-backend:
     dependencies:
       '@cap-js/agents':
-        specifier: ^0.9.10
-        version: 0.9.10(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
+        specifier: ^0.9.11
+        version: 0.9.11(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)
       '@mi8y/cap-agents-sdm-backend':
         specifier: workspace:*
         version: file:packages/cap-agents-sdm-backend(f9a0d246a702f55397097b0046939410)
@@ -299,7 +299,7 @@ importers:
     devDependencies:
       '@cap-js/sqlite':
         specifier: ^3
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
       cds-plugin-ui5:
         specifier: ^0.17.0
         version: 0.17.4(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(@ui5/builder@4.3.3)(express@5.3.0)
@@ -307,8 +307,8 @@ importers:
   examples/cap-agents-sdm-backend/.deploy/app-router:
     dependencies:
       '@sap/approuter':
-        specifier: ^23.4.0
-        version: 23.4.0(undici@6.29.1)
+        specifier: ^23.5.0
+        version: 23.5.0(undici@6.29.1)
 
   examples/cap-agents-sdm-backend/app/reports:
     devDependencies:
@@ -338,8 +338,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@cap-js/sqlite':
-        specifier: ^3.1.1
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        specifier: ^3.1.3
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
 
   packages/cap-agents-aicore-vectorstore:
     dependencies:
@@ -385,8 +385,8 @@ importers:
         specifier: ^0.20.0
         version: 0.20.0(@sap/cds-dk@10.1.0)(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(@sap/xssec@4.15.0)(@types/express@5.0.6)
       '@cap-js/sqlite':
-        specifier: ^3.1.1
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        specifier: ^3.1.3
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.13.0)
@@ -431,8 +431,8 @@ importers:
         specifier: ^0.20.0
         version: 0.20.0(@sap/cds-dk@10.1.0)(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(@sap/xssec@4.15.0)(@types/express@5.0.6)
       '@cap-js/sqlite':
-        specifier: ^3.1.1
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        specifier: ^3.1.3
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.13.0)
@@ -547,8 +547,8 @@ importers:
         specifier: ^0.20.0
         version: 0.20.0(@sap/cds-dk@10.1.0)(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(@sap/xssec@4.15.0)(@types/express@5.0.6)
       '@cap-js/sqlite':
-        specifier: ^3.1.1
-        version: 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+        specifier: ^3.1.3
+        version: 3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.13.0)
@@ -634,6 +634,115 @@ packages:
       zod:
         optional: true
 
+  '@antoniomuso/lz4-napi-android-arm-eabi@2.10.0':
+    resolution: {integrity: sha512-BmVivZ5OwdM5IogpqHEKGoMEOJ98ZhIf35cBAKlt5axZR1nCy8X6O8B1noyQZETSXw0901Z/uAx0/23+ulyxuQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm]
+    os: [android]
+
+  '@antoniomuso/lz4-napi-android-arm64@2.10.0':
+    resolution: {integrity: sha512-Oi2nIJvxG0ckK+lQYuuDtBI7mrQoj+glnNp4c19rhm0D0utkuRuI2bzqXOp5uth/IFNlP+W3pepfOCULeydKJw==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [android]
+
+  '@antoniomuso/lz4-napi-darwin-arm64@2.10.0':
+    resolution: {integrity: sha512-rrP5B4CJkSgHBAZ8jP/xGdXULDjDMF/DiUPxtBdo23CfkIOvf2VYGDF2vWO+1LDFMqlV4Mu4dZWwvOWklP4t4Q==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@antoniomuso/lz4-napi-darwin-x64@2.10.0':
+    resolution: {integrity: sha512-NytV3XbMC6JCX0uxiYgJV7cTUEWczT6e/rjfnIATsRuOOZLn1nNn1TIpGsAwLPcWoTgBsG0JcvLA1D+t3CLhAQ==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@antoniomuso/lz4-napi-freebsd-x64@2.10.0':
+    resolution: {integrity: sha512-CB7u672akKGZJr0MgH9qrBjcTRRf0yyPCBD0HjSChx+GfKJtQrMXEWLO68X+gTPjnlceywyqmzDA/t6zOavSYw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@antoniomuso/lz4-napi-linux-arm-gnueabihf@2.10.0':
+    resolution: {integrity: sha512-fjUVOWP0YYiaqXsrNAXa5pxdf+C6ql0sJFOZ/LZeID6fx8qle/+zjpJOYK/vE4dFOfxYFpMWXFYr+M/DfFhUdQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm]
+    os: [linux]
+
+  '@antoniomuso/lz4-napi-linux-arm64-gnu@2.10.0':
+    resolution: {integrity: sha512-Ai0MfalUR4par5YI0AciKUUGCuMeshU3KLzaCavEgA3VHc//fU37VrbmzU/SgNjcJzdKFB9d3JZZAAe2wZ1tSQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@antoniomuso/lz4-napi-linux-arm64-musl@2.10.0':
+    resolution: {integrity: sha512-LNUlCFiTfYUstWcpNP2op9tf6RfxWlB1LmkdGfUvt/L4xgagktDnDy6Bii+ErZfocQ/M8hUDJnA57c4a/uax4A==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@antoniomuso/lz4-napi-linux-ppc64-gnu@2.10.0':
+    resolution: {integrity: sha512-gNTGuwI2aYp+yNvFZe60iKVv/whfhTK3d3n8kbP0WG8nLvfka+wIch67aQM3G4eqB/KlS7fLAJdCvVC5x4CQWw==}
+    engines: {node: '>= 10'}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@antoniomuso/lz4-napi-linux-riscv64-gnu@2.10.0':
+    resolution: {integrity: sha512-mHh5I55EtfFxS82Cm+HyGt6XezvBVDZV406qvS80FxEhHP4yNititbaGd/uGJ8Hr0+Fh4TDKPyiDZps19FJEoQ==}
+    engines: {node: '>= 10'}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@antoniomuso/lz4-napi-linux-s390x-gnu@2.10.0':
+    resolution: {integrity: sha512-CVR4x8W5EqypGKsK2ffGxvtDz5NCUN6fx4jQPEMhL6LR66uc8TxKtYzlF+hvQnuVkN3Va+NwTGCurJS9CVPGFA==}
+    engines: {node: '>= 10'}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@antoniomuso/lz4-napi-linux-x64-gnu@2.10.0':
+    resolution: {integrity: sha512-UQQZephsIQrEbMM+Wp7SKYUqVR9DJLCMkZkOoLU9DDf2Ctvy6jXuqQoFF3ajh/mPh8gFp/s1WEcnUO8IRBiDpw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@antoniomuso/lz4-napi-linux-x64-musl@2.10.0':
+    resolution: {integrity: sha512-f30AGLcOsyiQU0EuWYmCZGID/6vcr/1scKaQ2G90QBJ/8aTWTwRDZGT7NPOE6mJ71ioI/ZLJGHiytjbiPjZfng==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@antoniomuso/lz4-napi-openharmony-arm64@2.10.0':
+    resolution: {integrity: sha512-LUrHBJcnHqKsCyt0LvgsrRij5VWHXtwUQyJZT+kXSfkW+snIqKqVzucFpMHETFDKQNkMTsmHruVV/UEBbYuw/A==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@antoniomuso/lz4-napi-win32-arm64-msvc@2.10.0':
+    resolution: {integrity: sha512-6k8Qu3V8fq4QbHS6vPQy8fggOvTUMQsVZP+WZBUMrG6A4ZPiMmPfFF+xJfLJCnOoijkBdRSiS1Y9oEv84lFPDw==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@antoniomuso/lz4-napi-win32-ia32-msvc@2.10.0':
+    resolution: {integrity: sha512-5zKO7JdZXM/GL5XuTufwtIc3OVLhbRC/5PkcY4XmpU/IjUm4P9OkBAPNqBTgFfZbDc7eCigf92UcPLEk1PIShg==}
+    engines: {node: '>= 10'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@antoniomuso/lz4-napi-win32-x64-msvc@2.10.0':
+    resolution: {integrity: sha512-YC15uBJQdkXtPpu0JXozeEAO+b4LVjo2gOWKsPNmhNGhtkIAnKJZo+ueO6KNaFx4W6H2DQyAEiP1DsoBND26fw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [win32]
+
   '@babel/code-frame@7.29.7':
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
     engines: {node: '>=6.9.0'}
@@ -669,8 +778,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cap-js/agents@0.9.10':
-    resolution: {integrity: sha512-TbI5qEZFsfjOIOgcpMA1K5aqQRcU3Qcim51czDvmPxd47zEeAcbzQt5DHLmq74NbaUDGhTG+ZTjX6cwr7phr5Q==}
+  '@cap-js/agents@0.9.11':
+    resolution: {integrity: sha512-ttU/e3BMCZT2BoD+FbRgiLKAggjalRRX3CdL/WvBiQA/Xss2v1xbMHmn2DZTQhv4acRApmADWQ16FpHOvYyOmQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@cap-js/audit-logging': '>=1'
@@ -722,8 +831,8 @@ packages:
       '@sap/cds-dk':
         optional: true
 
-  '@cap-js/db-service@3.1.2':
-    resolution: {integrity: sha512-cEjDCQZX2NDqiOYRioCzx31rlz+VD8ViTwg04dxiI4SBK6Sz19i59W3e8rVdlpK3cFTr95R9cJ1S/cPMtFbLCQ==}
+  '@cap-js/db-service@3.2.0':
+    resolution: {integrity: sha512-NyXBKS6E/1qFXHHept0g32xKpaOI9zgserMbU9m2tVl5YAn32S47mG4QNsQUAciYYCYv+ACrOb+XO8/l2CYbTw==}
     peerDependencies:
       '@sap/cds': ^10
       generic-pool: ^3.9.0
@@ -737,8 +846,8 @@ packages:
       '@sap/cds': '>=8'
       express: '>=4'
 
-  '@cap-js/sqlite@3.1.2':
-    resolution: {integrity: sha512-QrKtgX4UhlzQdwixy4w9jVDMyK1a+vY64QADwgoMiAuYfuP3vNm272R4d17wreDiqsTb5uyY9w9wA3TyDhdtOQ==}
+  '@cap-js/sqlite@3.1.3':
+    resolution: {integrity: sha512-4ehJwHYakFQccE9H+6cB2UDyvOh0qHrw2b1taChrYbF5e4cJ5EIHzhaOZk0SJ+uGbzGxQ3VXEebpFg/t+7HyLA==}
     peerDependencies:
       '@sap/cds': ^10
       better-sqlite3: ^12.0.0 || ^13.0.0
@@ -1307,8 +1416,8 @@ packages:
   '@sap-cloud-sdk/util@4.9.1':
     resolution: {integrity: sha512-1tuv+c6o2Y8/1F3UEdqiv3TPWzZDpCjxuDpAFtFBM8C+weum8ixgwc2YXEWvBzWvtSEl7C5L/o8jBqiuhcXF4w==}
 
-  '@sap/approuter@23.4.0':
-    resolution: {integrity: sha512-Ut24+XnN0Q7ItHI5isyatsEKdlK5c+1yndv0wKuvBf9PT6ftn4jmAPUhT+L+evx4O17pqEWFamvYq06nOMHxsg==}
+  '@sap/approuter@23.5.0':
+    resolution: {integrity: sha512-zxQDgMstLX9MluUdlSeN+zZrkpiaYPnxOsu/yScEyLAfLxCT8IUTyBxvzthaXpohxvUpUxahVDZIjhZbg/f1GQ==}
     engines: {node: ^22.0.0 || ^24.0.0}
 
   '@sap/audit-logging@7.0.0':
@@ -1902,6 +2011,7 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 0.x || 1.x
 
@@ -3240,6 +3350,10 @@ packages:
 
   lru-cache@4.1.5:
     resolution: {integrity: sha512-sWZlbEP2OsHNkXrMl5GYk/jKk70MBng6UU4YI/qGDYbgf6YbP4EvmqISbXCoJiRKs+1bSpFHVgQxvJ17F2li5g==}
+
+  lz4-napi@2.10.0:
+    resolution: {integrity: sha512-NEW7rrcRA+6928P2X9IB4TCeHXT1VKTz63+lmiKkWBMORI2OtenveC+DsqtYfWMZZ52gULHcon5Z7QgXvDpRHg==}
+    engines: {node: '>= 18'}
 
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
@@ -4756,6 +4870,57 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
+  '@antoniomuso/lz4-napi-android-arm-eabi@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-android-arm64@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-darwin-arm64@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-darwin-x64@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-freebsd-x64@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-arm-gnueabihf@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-arm64-gnu@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-arm64-musl@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-ppc64-gnu@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-riscv64-gnu@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-s390x-gnu@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-x64-gnu@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-linux-x64-musl@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-openharmony-arm64@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-win32-arm64-msvc@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-win32-ia32-msvc@2.10.0':
+    optional: true
+
+  '@antoniomuso/lz4-napi-win32-x64-msvc@2.10.0':
+    optional: true
+
   '@babel/code-frame@7.29.7':
     dependencies:
       '@babel/helper-validator-identifier': 7.29.7
@@ -4791,7 +4956,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cap-js/agents@0.9.10(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)':
+  '@cap-js/agents@0.9.11(@langchain/langgraph-checkpoint@1.2.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@langchain/langgraph-sdk@1.12.5(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)))(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))(debug@4.4.3)(express@5.3.0)(langsmith@0.9.0(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(undici@6.29.1)(ws@8.21.3)':
     dependencies:
       '@a2a-js/sdk': 0.3.14(express@5.3.0)
       '@cap-js/attachments': 4.0.0(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
@@ -4852,7 +5017,7 @@ snapshots:
     optionalDependencies:
       '@sap/cds-dk': 10.1.0
 
-  '@cap-js/db-service@3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))':
+  '@cap-js/db-service@3.2.0(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))':
     dependencies:
       '@sap/cds': 10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22)
 
@@ -4865,9 +5030,9 @@ snapshots:
       express: 5.3.0
       zod: 4.6.7
 
-  '@cap-js/sqlite@3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))':
+  '@cap-js/sqlite@3.1.3(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))':
     dependencies:
-      '@cap-js/db-service': 3.1.2(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
+      '@cap-js/db-service': 3.2.0(@sap/cds@10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22))
       '@sap/cds': 10.2.2(@eslint/js@10.0.1(eslint@10.13.0))(tar@7.5.22)
     transitivePeerDependencies:
       - generic-pool
@@ -5178,7 +5343,7 @@ snapshots:
       '@langchain/core': 1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3)
       '@langchain/langgraph': 1.5.1(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(zod@4.6.7)
       '@modelcontextprotocol/client': 2.4.0
-      '@modelcontextprotocol/core': 2.3.1
+      '@modelcontextprotocol/core': 2.4.0
       zod: 4.6.7
 
   '@langchain/openai@1.6.2(@langchain/core@1.3.2(openai@7.38.0(undici@6.29.1)(ws@8.21.3)(zod@4.6.7))(ws@8.21.3))(undici@6.29.1)(ws@8.21.3)':
@@ -5580,7 +5745,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@sap/approuter@23.4.0(undici@6.29.1)':
+  '@sap/approuter@23.5.0(undici@6.29.1)':
     dependencies:
       '@sap/audit-logging': 7.0.0
       '@sap/e2e-trace': 6.0.0
@@ -5611,6 +5776,7 @@ snapshots:
       jwt-decode: 2.2.0
       lodash: 4.18.1
       lru-cache: 4.1.5
+      lz4-napi: 2.10.0
       mime: 4.1.0
       ms: 2.1.3
       mustache: 4.2.0
@@ -7667,6 +7833,26 @@ snapshots:
     dependencies:
       pseudomap: 1.0.2
       yallist: 2.1.2
+
+  lz4-napi@2.10.0:
+    optionalDependencies:
+      '@antoniomuso/lz4-napi-android-arm-eabi': 2.10.0
+      '@antoniomuso/lz4-napi-android-arm64': 2.10.0
+      '@antoniomuso/lz4-napi-darwin-arm64': 2.10.0
+      '@antoniomuso/lz4-napi-darwin-x64': 2.10.0
+      '@antoniomuso/lz4-napi-freebsd-x64': 2.10.0
+      '@antoniomuso/lz4-napi-linux-arm-gnueabihf': 2.10.0
+      '@antoniomuso/lz4-napi-linux-arm64-gnu': 2.10.0
+      '@antoniomuso/lz4-napi-linux-arm64-musl': 2.10.0
+      '@antoniomuso/lz4-napi-linux-ppc64-gnu': 2.10.0
+      '@antoniomuso/lz4-napi-linux-riscv64-gnu': 2.10.0
+      '@antoniomuso/lz4-napi-linux-s390x-gnu': 2.10.0
+      '@antoniomuso/lz4-napi-linux-x64-gnu': 2.10.0
+      '@antoniomuso/lz4-napi-linux-x64-musl': 2.10.0
+      '@antoniomuso/lz4-napi-openharmony-arm64': 2.10.0
+      '@antoniomuso/lz4-napi-win32-arm64-msvc': 2.10.0
+      '@antoniomuso/lz4-napi-win32-ia32-msvc': 2.10.0
+      '@antoniomuso/lz4-napi-win32-x64-msvc': 2.10.0
 
   magic-string@0.30.21:
     dependencies:
