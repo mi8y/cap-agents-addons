@@ -50,10 +50,10 @@
     "@cap-js/cds-types": "^0.20.0",
     "@eslint/js": "^10.0.1",
     "@sap/cds": ">=10",
-    "@tsconfig/recommended": "^1.0.13",
+    "@tsconfig/recommended": "^1.0.14",
     "@types/node": "^26.6.6",
-    "eslint": "^10.9.1",
-    "typescript": "^6.0.3",
+    "eslint": "^10.16.0",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.65.0"
   },
   "peerDependencies": {
